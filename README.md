@@ -12,3 +12,7 @@ This repo exists so I can practice:
 ## Usage
 
 Nothing to run here yet — this is just a starting point.
+
+## License
+
+This project has no license yet — treat it as private practice code, not for reuse.
